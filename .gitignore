@@ -1,0 +1,21 @@
+node_modules/
+npm-debug.log*
+*.log
+
+# Runtime data
+data/
+DailyAgent/
+chrome-readable-profile/
+*.sqlite
+*.sqlite-*
+
+# Build output
+dist/
+out/
+release/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
