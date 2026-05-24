@@ -1,0 +1,21 @@
+{
+  "name": "daily-agent",
+  "version": "0.1.0",
+  "description": "Local Windows activity monitor and daily Markdown reporter.",
+  "main": "src/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "electron:sqlite-check": "electron scripts/electron-sqlite-check.js",
+    "electron:icon-check": "electron scripts/electron-icon-check.js",
+    "check": "node --check src/main.js && node --check src/db.js && node --check src/report.js && node --check src/collector.js && node --check src/server.js && node --check src/context-reader.js && node --check src/chrome-reader.js && node --check src/office-reader.js && node --check src/vision.js && node --check src/ollama.js && node --check src/private-summary.js && node --check src/deep-monitor.js && node --check src/assistant.js && node --check src/project-memory.js && node --check src/task-analysis.js && node --check src/task-blocks.js && node --check src/memory.js && node --check src/classifier.js",
+    "smoke": "node scripts/smoke.js"
+  },
+  "devDependencies": {
+    "electron": "^42.2.0"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.17",
+    "ws": "^8.21.0"
+  }
+}
